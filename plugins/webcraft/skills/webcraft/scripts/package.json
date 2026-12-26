@@ -1,0 +1,8 @@
+{
+  "name": "webcraft-scripts",
+  "private": true,
+  "type": "module",
+  "description": "Audit tooling for the webcraft skill. One-time: npm ci && npx playwright install chromium webkit firefox",
+  "engines": { "node": ">=20" },
+  "dependencies": { "playwright": "1.66.1" }
+}

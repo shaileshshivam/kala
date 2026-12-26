@@ -1,0 +1,10 @@
+{
+  "name": "webcraft",
+  "description": "Build, audit and refine robust, fast, accessible, beautiful websites, phone-first.",
+  "version": "0.1.0",
+  "author": { "name": "Shailesh Shivam" },
+  "homepage": "https://github.com/shaileshshivam/kala",
+  "repository": "https://github.com/shaileshshivam/kala",
+  "license": "MIT",
+  "keywords": ["web", "mobile", "responsive", "css", "accessibility", "design-system", "safari", "performance"]
+}

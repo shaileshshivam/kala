@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kala",
+  "description": "कला (kala, \"craft\"): skills for building the web well. No hooks, no telemetry, no remote code.",
+  "owner": { "name": "Shailesh Shivam" },
+  "plugins": [
+    {
+      "name": "webcraft",
+      "source": "./plugins/webcraft",
+      "description": "Build, audit and refine robust, fast, accessible, beautiful websites, phone-first.",
+      "version": "0.1.0",
+      "category": "development",
+      "keywords": ["web", "mobile", "responsive", "css", "accessibility", "design-system", "safari", "performance"]
+    }
+  ]
+}
